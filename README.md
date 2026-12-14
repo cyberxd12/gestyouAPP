@@ -1,3 +1,4 @@
+<img width="310" height="685" alt="Captura de tela 2026-12-13 212831" src="https://github.com/user-attachments/assets/d3c4af62-e558-4ae2-8fdb-395332b7897a" />
 # GestYou
 
 - Aluno: Luiz Felipe Amorim Santos
@@ -39,7 +40,9 @@ Os testes estão em `app/src/test/java/com/example/gestyouapp/ContaValidadorTest
 Para rodar os testes, clique com o botão direito em `ContaValidadorTest` e escolha Run.
 
 ## Telas
-
+<img width="310" height="685" alt="Captura de tela 2026-12-13 212831" src="https://github.com/user-attachments/assets/62def47e-bebd-4091-afb1-a0d890d74a92" />
+<img width="310" height="690" alt="Captura de tela 2026-12-13 212907" src="https://github.com/user-attachments/assets/216a0b99-76a5-4c9a-bdbc-b03ebc53b728" />
+<img width="308" height="688" alt="Captura de tela 2026-12-13 212921" src="https://github.com/user-attachments/assets/8e7b8872-af96-4911-8acf-51d4b24648be" />
 
 ## Defeito corrigido com o depurador
 
