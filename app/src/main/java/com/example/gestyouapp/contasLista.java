@@ -31,7 +31,7 @@ public class contasLista extends AppCompatActivity implements ContaAdapter.Ouvin
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         EdgeToEdge.enable(this);
-        setContentView(R.layout.contas_lista);
+        setContentView(R.layout.activity_contas_lista);
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {
             Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
@@ -51,7 +51,7 @@ public class contasLista extends AppCompatActivity implements ContaAdapter.Ouvin
     @Override
     protected void onResume() {
         super.onResume();
-        carregar();
+       carregar();
     }
 
     /** Busca as contas no banco e entrega ao adapter. */

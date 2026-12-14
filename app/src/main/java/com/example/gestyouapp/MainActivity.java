@@ -53,7 +53,7 @@ public class MainActivity extends AppCompatActivity {
         String descricao = etDescricao.getText().toString();
         String valorTexto = etValor.getText().toString();
         try {
-            double valor = ContaValidador.validar(descricao, valorTexto);
+            double valor = ContasValidador.validar(descricao, valorTexto);
             long id = dao.adicionar(descricao, valor);
             if (id == -1) {
                 aviso("Não foi possível salvar");

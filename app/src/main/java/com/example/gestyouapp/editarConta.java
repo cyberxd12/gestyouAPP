@@ -28,7 +28,7 @@ public class editarConta extends AppCompatActivity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         EdgeToEdge.enable(this);
-        setContentView(R.layout.editar_conta);
+        setContentView(R.layout.activity_editar_conta);
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {
             Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
@@ -76,7 +76,7 @@ public class editarConta extends AppCompatActivity {
         String descricao = etDescricao.getText().toString();
         String valorTexto = etValor.getText().toString();
         try {
-            double valor = ContaValidador.validar(descricao, valorTexto);
+            double valor = ContasValidador.validar(descricao, valorTexto);
             int linhas = dao.atualizar(new Conta(id, descricao, valor));
             if (linhas == 0) {
                 aviso("Não foi possível salvar");
