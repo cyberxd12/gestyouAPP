@@ -1,4 +1,3 @@
-<img width="310" height="685" alt="Captura de tela 2026-12-13 212831" src="https://github.com/user-attachments/assets/d3c4af62-e558-4ae2-8fdb-395332b7897a" />
 # GestYou
 
 - Aluno: Luiz Felipe Amorim Santos
@@ -36,6 +35,8 @@ Os testes estão em `app/src/test/java/com/example/gestyouapp/ContaValidadorTest
 1. Clone o repositório e abra a pasta no Android Studio.
 2. Aguarde o Gradle sincronizar.
 3. Escolha um emulador e clique em Run.
+
+Para instalar direto no celular, baixe o APK na seção Releases do repositório.
 
 Para rodar os testes, clique com o botão direito em `ContaValidadorTest` e escolha Run.
 
