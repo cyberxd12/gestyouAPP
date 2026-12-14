@@ -1,1 +1,48 @@
-# gestyouAPP
+# GestYou
+
+- Aluno: Luiz Felipe Amorim Santos
+- Turma: G10141
+- Tema: gestão de contas
+
+App Android em Java e XML para cadastrar, listar, editar e excluir contas, com os dados salvos em SQLite.
+
+## Requisitos
+
+- RF01: O app deve permitir cadastrar uma conta com descrição e valor.
+- RF02: O app deve exigir a descrição da conta.
+- RF03: O app deve aceitar apenas valor numérico maior que zero.
+- RF04: O app deve listar todas as contas cadastradas.
+- RF05: O app deve permitir editar a descrição e o valor de uma conta.
+- RF06: O app deve pedir confirmação antes de excluir uma conta.
+- RF07: O app deve manter as contas salvas depois de girar a tela e de fechar o app.
+
+## Matriz de rastreabilidade
+
+| Requisito | Classe | Teste |
+|---|---|---|
+| RF01 | ContaValidador, contasDao, MainActivity | rf01_dadosValidos_devolveValor |
+| RF02 | ContaValidador | rf02_descricaoVazia_lancaExcecao |
+| RF03 | ContaValidador | rf03_valorZero_lancaExcecao, rf03_valorUmCentavo_passa |
+| RF04 | contasDao, ContaAdapter, contasLista | manual |
+| RF05 | contasDao, editarConta | manual |
+| RF06 | contasLista, contasDao | manual |
+| RF07 | DbHelper, contasLista | manual |
+
+Os testes estão em `app/src/test/java/com/example/gestyouapp/ContaValidadorTest.java`.
+
+## Como rodar
+
+1. Clone o repositório e abra a pasta no Android Studio.
+2. Aguarde o Gradle sincronizar.
+3. Escolha um emulador e clique em Run.
+
+Para rodar os testes, clique com o botão direito em `ContaValidadorTest` e escolha Run.
+
+## Telas
+
+
+## Defeito corrigido com o depurador
+
+- Sintoma: ao confirmar a exclusão, aparecia "Conta excluída", mas a conta continuava na lista. Ela só sumia ao sair da tela e voltar.
+- Onde estava o problema: no método `excluir` da `contasLista`. Com um breakpoint na linha `dao.excluir(c.getId())`, o Database Inspector mostrou que a conta já tinha saído da tabela, mas no painel Variables a lista `dados` do adapter ainda tinha a conta. A tela não recarregava a lista depois de excluir.
+- Correção: chamar `carregar()` logo depois de `dao.excluir(c.getId())`, para buscar a lista de novo no banco e atualizar o adapter.
