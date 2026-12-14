@@ -20,9 +20,9 @@ App Android em Java e XML para cadastrar, listar, editar e excluir contas, com o
 
 | Requisito | Classe | Teste |
 |---|---|---|
-| RF01 | ContaValidador, contasDao, MainActivity | rf01_dadosValidos_devolveValor |
-| RF02 | ContaValidador | rf02_descricaoVazia_lancaExcecao |
-| RF03 | ContaValidador | rf03_valorZero_lancaExcecao, rf03_valorUmCentavo_passa |
+| RF01 | ContasValidador, contasDao, MainActivity | rf01_dadosValidos_devolveValor |
+| RF02 | ContasValidador | rf02_descricaoVazia_lancaExcecao |
+| RF03 | ContasValidador | rf03_valorZero_lancaExcecao, rf03_valorUmCentavo_passa |
 | RF04 | contasDao, ContaAdapter, contasLista | manual |
 | RF05 | contasDao, editarConta | manual |
 | RF06 | contasLista, contasDao | manual |
