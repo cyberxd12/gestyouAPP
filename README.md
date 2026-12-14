@@ -46,6 +46,7 @@ Para rodar os testes, clique com o botão direito em `ContaValidadorTest` e esco
 <img width="308" height="688" alt="Captura de tela 2026-12-13 212921" src="https://github.com/user-attachments/assets/8e7b8872-af96-4911-8acf-51d4b24648be" />
 
 ## Defeito corrigido com o depurador
+<img width="1880" height="997" alt="Captura de tela 2026-12-13 223000" src="https://github.com/user-attachments/assets/fab93829-85c4-4baa-a862-ba4943d8e99c" />
 
 - Sintoma: ao confirmar a exclusão, aparecia "Conta excluída", mas a conta continuava na lista. Ela só sumia ao sair da tela e voltar.
 - Onde estava o problema: no método `excluir` da `contasLista`. Com um breakpoint na linha `dao.excluir(c.getId())`, o Database Inspector mostrou que a conta já tinha saído da tabela, mas no painel Variables a lista `dados` do adapter ainda tinha a conta. A tela não recarregava a lista depois de excluir.
