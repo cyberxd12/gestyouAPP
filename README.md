@@ -1,7 +1,7 @@
 # GestYou
 
 - Aluno: Luiz Felipe Amorim Santos
-- Turma: G10141
+- Turma: G101662
 - Tema: gestão de contas
 
 App Android em Java e XML para cadastrar, listar, editar e excluir contas, com os dados salvos em SQLite.
